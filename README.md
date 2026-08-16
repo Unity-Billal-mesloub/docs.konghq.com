@@ -4,7 +4,7 @@
 
 # Kong's Documentation Website
 
-This repository contains the source content and code for [Kong](https://github.com/Kong/kong)'s documentation website. It's built using [Jekyll](https://jekyllrb.com/) and deployed with [Netlify](https://www.netlify.com/).
+This repository contains the source content and code for [Kong](https://github.com/Unity-Billal-mesloub/kong)'s documentation website. It's built using [Jekyll](https://jekyllrb.com/) and deployed with [Netlify](https://www.netlify.com/).
 
 ## Getting started
 
